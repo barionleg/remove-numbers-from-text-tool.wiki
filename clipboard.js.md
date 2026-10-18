@@ -1,5 +1,12 @@
 [Welcome to the clipboard.js wiki!](https://github.com/barionleg/clipboard.js/wiki/Home/)
 
+georgian version "copied!" & "copy to clipboard" used at [remove-numbers-from-text-tool](https://github.com/barionleg/remove-numbers-from-text-tool/wiki)
+
+Thanks!
+
+https://github.com/barionleg/clipboard.js/blob/master/src/geo-clipboard.js
+
+<img width="922" height="421" alt="image" src="https://github.com/user-attachments/assets/b2101153-3728-48da-9e66-521fe6a035a5" />
 
 
 # clipboard.js
