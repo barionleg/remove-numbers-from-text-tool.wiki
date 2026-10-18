@@ -1,1 +1,14 @@
-Welcome to the remove-numbers-from-text-tool wiki!
+[Welcome to the remove-numbers-from-text-tool wiki!](https://github.com/barionleg/remove-numbers-from-text-tool/wiki/Home/)
+
+
+
+https://barionleg.github.io/remove-numbers-from-text-tool/index.html
+
+<img width="316" height="352" alt="image" src="https://github.com/user-attachments/assets/233d9818-480b-4cc3-afa6-5db5faba001f" />
+
+
+<!--![image](https://github.com/barionleg/remove-numbers-from-text/assets/102619282/2f2538c2-f4b0-4a9e-93c1-edaa88c01be2)-->
+
+https://barionleg.github.io/remove-numbers-from-text-tool/gindex.html
+
+
