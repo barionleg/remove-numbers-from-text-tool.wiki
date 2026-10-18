@@ -6,7 +6,7 @@ Thanks!
 
 https://github.com/barionleg/clipboard.js/blob/master/src/geo-clipboard.js
 
-<img width="922" height="421" alt="image" src="https://github.com/user-attachments/assets/b2101153-3728-48da-9e66-521fe6a035a5" />
+<img width="913" height="434" alt="image" src="https://github.com/user-attachments/assets/35e86343-1bbc-44e1-8320-186c49c656bf" />
 
 
 # clipboard.js
