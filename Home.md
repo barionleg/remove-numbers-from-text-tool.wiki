@@ -13,4 +13,7 @@ https://barionleg.github.io/remove-numbers-from-text-tool/gindex.html
 
 <img width="326" height="422" alt="image" src="https://github.com/user-attachments/assets/7086f1b1-d66a-410d-9af1-5f85ed44d3a9" />
 
+uppdated even buttons
 
+[<img width="913" height="434" alt="image" src="https://github.com/user-attachments/assets/35e86343-1bbc-44e1-8320-186c49c656bf" />
+](https://github.com/barionleg/remove-numbers-from-text-tool/wiki/clipboard.js)
